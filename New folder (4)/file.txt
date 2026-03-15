@@ -1,0 +1,31 @@
+
+2. Go to https://app.netlify.com/drop
+3. Drag the `dist` folder to the deployment area
+4. Your app will be live at `https://random-name.netlify.app`
+
+### Option B: Connect GitHub (Recommended)
+1. Go to https://app.netlify.com
+2. Click "Add new site" → "Import an existing project"
+3. Connect your GitHub account
+4. Select your `ai-chat-companion` repository
+5. Configure build settings:
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+6. Click "Deploy site"
+
+## Step 3: Get Gemini API Key
+
+1. Visit https://makersuite.google.com/
+2. Sign in with Google account
+3. Create API key
+4. Use it in your deployed chat app
+
+## Troubleshooting
+
+If you get build errors:
+1. Check that all files are committed
+2. Ensure `node_modules` is in .gitignore
+3. Verify Netlify has access to your GitHub repo
+
+## Live Demo
+Your app will be available at: `https://your-app-name.netlify.app`
